@@ -1,0 +1,6 @@
+undamped windows       L= 1: median |SOD err| 3.1e-02 | |err - delta/2| 1.6e-02 | eps 2.0e-01 (eps^2 4.0e-02)
+undamped windows       L= 3: median |SOD err| 8.3e-03 | |err - delta/2| 4.2e-04 | eps 3.7e-02 (eps^2 1.3e-03)
+undamped windows       L=10: median |SOD err| 3.5e-03 | |err - delta/2| 1.6e-04 | eps 2.4e-02 (eps^2 5.8e-04)
+Rayleigh 0.05 windows  L= 1: median |SOD err| 5.6e-02 | |err - delta/2| 2.5e-02 | eps 2.6e-01 (eps^2 6.9e-02)
+Rayleigh 0.05 windows  L= 3: median |SOD err| 4.6e-02 | |err - delta/2| 1.2e-02 | eps 1.8e-01 (eps^2 3.2e-02)
+Rayleigh 0.05 windows  L=10: median |SOD err| 4.5e-02 | |err - delta/2| 9.6e-03 | eps 2.0e-01 (eps^2 3.9e-02)

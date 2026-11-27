@@ -1,0 +1,11 @@
+[2a] state-space SOD, windows of T1/2, 20 random ICs: worst rel. error in s_k, worst (1-MAC) of complex modes
+  Rayleigh zeta=0.3      zeta=[0.3   0.259 0.3  ]: |ds/s| 7.0e-07, 1-MAC 8.0e-12, reduced-vs-full 7.0e-07
+  dashpot c1=0.6         zeta=[0.089 0.036 0.076]: |ds/s| 1.1e-07, 1-MAC 6.6e-14, reduced-vs-full 1.1e-07
+  dashpot c1=3.0         zeta=[0.392 0.686 0.067]: |ds/s| 1.3e-03, 1-MAC 2.4e-06, reduced-vs-full 1.3e-03
+  dashpot c13 skew-ish   zeta=[0.1   0.618 0.062]: |ds/s| 1.4e-06, 1-MAC 2.9e-12, reduced-vs-full 1.4e-06
+
+[2b] circulation geometry: single complex mode (c1=0.6), plane of S vs span(Re phi, Im phi)
+  mode |s|=0.707: singular values of S [1.00000000e+00 1.00000000e+00 8.20373249e-18], principal angles to modal plane (deg) [0.00000000e+00 1.20741827e-06]
+  mode |s|=1.649: singular values of S [1.00000000e+00 1.00000000e+00 1.49646138e-16], principal angles to modal plane (deg) [0.00000000e+00 1.47877933e-06]
+  mode |s|=2.348: singular values of S [1.00000000e+00 1.00000000e+00 3.05732109e-17], principal angles to modal plane (deg) [8.53773646e-07 1.47877933e-06]
+  classical (Rayleigh) single mode: |S|/|Sx| = 4.4019330789619667e-16

@@ -1,0 +1,10 @@
+record: 4_5_Pendulum_Free_Decay.mat  runs: 40  half-cycles: 1716  (backbone fit: 1668 with 3<A<100 deg; loss fit: 1705 with A>2 deg)
+f0      = 1.5746906908498 Hz
+omega_0 = 9.89407341209994 rad/s    (paper: 9.894 rad/s)
+mu_c    = 0.00934675667231669 rad      (paper: 0.009347 rad)
+kappa_q = 0.00451907337714624          (paper: 0.004519)
+loss-fit rms residual = 0.0856006 deg
+relative difference from the lab pipeline (report_numbers.json):
+  omega_0  0.00e+00
+  mu_c     0.00e+00
+  kappa_q  0.00e+00

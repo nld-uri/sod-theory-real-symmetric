@@ -1,0 +1,2 @@
+classical   : |err| range 2.6e-11-2.3e-02; relative mismatch of prediction: median 8.8e-04, 90% 4.7e-02; for |err|<1e-3: median 5.1e-04, max 3.4e-01
+nonclassical: |err| range 1.7e-08-1.0e-01; relative mismatch of prediction: median 1.4e-04, 90% 1.2e-02; for |err|<1e-3: median 5.9e-05, max 3.2e+00

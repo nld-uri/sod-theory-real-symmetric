@@ -1,0 +1,17 @@
+classical (modal damping z_i = s*(1,1.5,0.7)), fixed random W
+  s=1e-03: exact [-3.283e-13 -5.694e-12  1.402e-12]  formula [-3.295e-13 -5.693e-12  1.401e-12]  max rel diff 3.8e-03
+  s=3e-03: exact [-2.669e-11 -4.609e-10  1.134e-10]  formula [-2.669e-11 -4.612e-10  1.135e-10]  max rel diff 5.9e-04
+  s=1e-02: exact [-3.290e-09 -5.656e-08  1.393e-08]  formula [-3.295e-09 -5.693e-08  1.401e-08]  max rel diff 6.6e-03
+  s=3e-02: exact [-2.635e-07 -4.350e-06  1.076e-06]  formula [-2.669e-07 -4.612e-06  1.135e-06]  max rel diff 6.0e-02
+non-classical (dashpot at DOF 1, coefficient s), fixed random W
+  s=1e-03: exact [ 8.736e-08  1.713e-08 -2.411e-07]  formula [ 8.736e-08  1.713e-08 -2.411e-07]  max rel diff 2.1e-06
+  s=3e-03: exact [ 7.862e-07  1.542e-07 -2.170e-06]  formula [ 7.862e-07  1.542e-07 -2.170e-06]  max rel diff 1.8e-05
+  s=1e-02: exact [ 8.735e-06  1.713e-06 -2.411e-05]  formula [ 8.736e-06  1.713e-06 -2.411e-05]  max rel diff 2.1e-04
+  s=3e-02: exact [ 7.860e-05  1.539e-05 -2.167e-04]  formula [ 7.862e-05  1.542e-05 -2.170e-04]  max rel diff 1.8e-03
+forcing proportional to damping, W = C (non-classical, s=0.05): [-1.11022302e-16 -5.55111512e-16  6.66133815e-16]
+forcing proportional to damping, W = C, five random non-classical C:
+   max |w^/w-1| = 4.440892098500626e-16
+   max |w^/w-1| = 2.220446049250313e-15
+   max |w^/w-1| = 1.5543122344752192e-15
+   max |w^/w-1| = 1.1102230246251565e-15
+   max |w^/w-1| = 5.551115123125783e-16

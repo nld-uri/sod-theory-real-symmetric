@@ -1,0 +1,18 @@
+/home/claude/sodpaper/python/t9_noise_sampling.py:53: RuntimeWarning: All-NaN slice encountered
+  print(f"T={L}T1 spp={spp:3d} noise={nl:6.3f}: "+" | ".join(f"{k} {np.nanmedian(v):.1e}" + (f"({np.isnan(v).sum()} nonPD)" if np.isnan(v).any() else "") for k,v in R.items()),flush=True)
+T=3.0T1 spp= 10 noise= 0.000: SOD-cd 6.3e-02 | SOD-sg 1.7e-01 | sym-end 6.5e-02 | sym-fit 7.3e-02 | SOD-lag nan(30 nonPD) | sym-lag 6.0e-02
+T=3.0T1 spp= 10 noise= 0.001: SOD-cd 5.8e-02 | SOD-sg 1.7e-01 | sym-end 6.2e-02 | sym-fit 6.8e-02 | SOD-lag nan(30 nonPD) | sym-lag 6.5e-02
+T=3.0T1 spp= 10 noise= 0.010: SOD-cd 6.4e-02 | SOD-sg 1.7e-01 | sym-end 6.9e-02 | sym-fit 8.2e-02 | SOD-lag nan(30 nonPD) | sym-lag 6.3e-02
+T=3.0T1 spp= 10 noise= 0.050: SOD-cd 5.9e-02 | SOD-sg 1.7e-01 | sym-end 6.1e-02 | sym-fit 6.6e-02 | SOD-lag nan(30 nonPD) | sym-lag 5.9e-02
+T=3.0T1 spp= 25 noise= 0.000: SOD-cd 1.3e-02 | SOD-sg 1.2e-02 | sym-end 1.1e-02 | sym-fit 1.6e-02 | SOD-lag 1.9e-02 | sym-lag 2.1e-02
+T=3.0T1 spp= 25 noise= 0.001: SOD-cd 1.6e-02 | SOD-sg 1.3e-02 | sym-end 9.9e-03 | sym-fit 1.3e-02 | SOD-lag 2.1e-02 | sym-lag 2.1e-02
+T=3.0T1 spp= 25 noise= 0.010: SOD-cd 1.2e-02 | SOD-sg 1.1e-02 | sym-end 7.3e-03 | sym-fit 1.1e-02 | SOD-lag 2.0e-02 | sym-lag 1.9e-02
+T=3.0T1 spp= 25 noise= 0.050: SOD-cd 5.6e-02 | SOD-sg 1.2e-02 | sym-end 5.5e-02 | sym-fit 5.5e-02 | SOD-lag 2.1e-02 | sym-lag 1.9e-02
+T=3.0T1 spp= 60 noise= 0.000: SOD-cd 9.6e-03 | SOD-sg 9.5e-03 | sym-end 3.1e-03 | sym-fit 7.4e-03 | SOD-lag 1.1e-02 | sym-lag 5.0e-03
+T=3.0T1 spp= 60 noise= 0.001: SOD-cd 1.0e-02 | SOD-sg 1.0e-02 | sym-end 2.9e-03 | sym-fit 9.7e-03 | SOD-lag 1.1e-02 | sym-lag 5.8e-03
+T=3.0T1 spp= 60 noise= 0.010: SOD-cd 2.1e-02 | SOD-sg 1.0e-02 | sym-end 1.4e-02 | sym-fit 1.2e-02 | SOD-lag 1.1e-02 | sym-lag 7.2e-03
+T=3.0T1 spp= 60 noise= 0.050: SOD-cd 3.1e-01 | SOD-sg 4.3e-02 | sym-end 3.1e-01 | sym-fit 3.1e-01 | SOD-lag 2.5e-02 | sym-lag 2.9e-02
+T=3.0T1 spp=150 noise= 0.000: SOD-cd 1.0e-02 | SOD-sg 1.0e-02 | sym-end 1.0e-03 | sym-fit 6.7e-03 | SOD-lag 1.0e-02 | sym-lag 2.0e-03
+T=3.0T1 spp=150 noise= 0.001: SOD-cd 9.6e-03 | SOD-sg 1.0e-02 | sym-end 1.4e-03 | sym-fit 5.6e-03 | SOD-lag 1.0e-02 | sym-lag 2.6e-03
+T=3.0T1 spp=150 noise= 0.010: SOD-cd 9.2e-02 | SOD-sg 1.9e-02 | sym-end 9.0e-02 | sym-fit 8.2e-02 | SOD-lag 1.2e-02 | sym-lag 1.2e-02
+T=3.0T1 spp=150 noise= 0.050: SOD-cd 1.4e+00 | SOD-sg 2.5e-01 | sym-end 1.4e+00 | sym-fit 1.4e+00 | SOD-lag 7.1e-02 | sym-lag 9.9e-02

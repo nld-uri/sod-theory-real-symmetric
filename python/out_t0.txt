@@ -1,0 +1,30 @@
+omega_n = [0.70187 1.64261 2.37541]
+
+--- Rayleigh damping, zeta_i = [0.01    0.00864 0.01   ]
+white noise, W=M (indep. modal forcing)    lam*w^2 = [1. 1. 1.]  MACdiag= [1. 1. 1.]  |S|/|Sx|=3.35e-16
+white noise, force at DOF1 only            lam*w^2 = [1. 1. 1.]  MACdiag= [1. 1. 1.]  |S|/|Sx|=1.56e-02
+free decay, initial displacement           lam*w^2 = [1.0004 1.0003 1.0004]  MACdiag= [1. 1. 1.] 
+free decay, initial velocity               lam*w^2 = [1. 1. 1.]  MACdiag= [1. 1. 1.] 
+
+--- Rayleigh damping, zeta_i = [0.1     0.08636 0.1    ]
+white noise, W=M (indep. modal forcing)    lam*w^2 = [1. 1. 1.]  MACdiag= [1. 1. 1.]  |S|/|Sx|=2.15e-16
+white noise, force at DOF1 only            lam*w^2 = [1.00081 1.00579 0.99146]  MACdiag= [0.99991 0.98198 0.99445]  |S|/|Sx|=1.38e-01
+free decay, initial displacement           lam*w^2 = [1.04016 1.03021 1.02062]  MACdiag= [0.99774 0.97814 0.99564] 
+free decay, initial velocity               lam*w^2 = [1.00081 1.00579 0.99146]  MACdiag= [0.99993 0.99203 0.98188] 
+
+--- Rayleigh damping, zeta_i = [0.3     0.25909 0.3    ]
+white noise, W=M (indep. modal forcing)    lam*w^2 = [1. 1. 1.]  MACdiag= [1. 1. 1.]  |S|/|Sx|=5.07e-16
+white noise, force at DOF1 only            lam*w^2 = [1.03507 1.08943 0.85488]  MACdiag= [0.99605 0.75683 0.92728]  |S|/|Sx|=2.64e-01
+free decay, initial displacement           lam*w^2 = [1.37604 1.21189 0.97019]  MACdiag= [0.93138 0.73382 0.91442] 
+free decay, initial velocity               lam*w^2 = [1.03507 1.08943 0.85488]  MACdiag= [0.99709 0.81632 0.75853] 
+
+--- non-proportional damping (dashpot on DOF1 only)
+white noise W=M, c1=0.02                   lam*w^2 = [0.99997 0.99999 1.0001 ]  MACdiag= [1. 1. 1.]  |S|/|Sx|=3.67e-03
+white noise W=M, c1=0.2                    lam*w^2 = [0.99721 0.99935 1.01004]  MACdiag= [1.      1.      0.99986]  |S|/|Sx|=3.67e-02
+white noise W=M, c1=0.6                    lam*w^2 = [0.97655 0.99574 1.08151]  MACdiag= [0.99994 0.99994 0.98945]  |S|/|Sx|=1.09e-01
+
+--- checks
+x0 = [-0.78855  0.08148 -1.25563]  M^-1 e1 = [1. 0. 0.]
+identity residual |Sv - Sx A^T - S B^T| = 2.4502711191023975e-15
+SDOF zeta=0.05: lam*w^2 over IC phase 0..pi: [1.01   1.0941 1.0891 1.     0.9159 0.9209 1.01  ]
+SDOF zeta=0.2: lam*w^2 over IC phase 0..pi: [1.16    1.46641 1.38641 1.      0.69359 0.77359 1.16   ]

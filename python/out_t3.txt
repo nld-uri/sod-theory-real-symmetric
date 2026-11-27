@@ -1,0 +1,10 @@
+L=0.25: median worst err  SOD 6.2e-01 | sym-corrected SOD 3.8e-01 | exact LS (nonsym) 1.9e-07 | skew/sym of Bd 1.00 | not PD 14/20
+      gain (all-case SOD median / PD-case corrected median) 1.64;  gain on the same PD subset 1.43;  PD cases 6/20
+L=0.5: median worst err  SOD 1.6e-01 | sym-corrected SOD 7.2e-02 | exact LS (nonsym) 3.2e-07 | skew/sym of Bd 0.98 | not PD 6/20
+      gain (all-case SOD median / PD-case corrected median) 2.21;  gain on the same PD subset 2.03;  PD cases 14/20
+L=1: median worst err  SOD 3.3e-02 | sym-corrected SOD 1.7e-02 | exact LS (nonsym) 2.3e-07 | skew/sym of Bd 0.85 | not PD 0/20
+      gain (all-case SOD median / PD-case corrected median) 1.97;  gain on the same PD subset 1.97;  PD cases 20/20
+L=2: median worst err  SOD 2.5e-02 | sym-corrected SOD 4.5e-03 | exact LS (nonsym) 1.6e-07 | skew/sym of Bd 0.82 | not PD 0/20
+      gain (all-case SOD median / PD-case corrected median) 5.41;  gain on the same PD subset 5.41;  PD cases 20/20
+L=5: median worst err  SOD 1.0e-02 | sym-corrected SOD 4.0e-04 | exact LS (nonsym) 4.6e-08 | skew/sym of Bd 0.84 | not PD 0/20
+      gain (all-case SOD median / PD-case corrected median) 26.13;  gain on the same PD subset 26.13;  PD cases 20/20

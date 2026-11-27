@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or these stored results, please cite the article and this archive."
+type: software
+title: "Code and data for: Smooth orthogonal decomposition as a real symmetric decomposition: damping, circulation, finite windows and noise"
+version: 1.0.0
+doi: "10.5281/zenodo.24575462"
+license: MIT
+repository-code: "https://github.com/nld-uri/sod-theory-real-symmetric"
+authors:
+  - family-names: Chelidze
+    given-names: David
+    orcid: "https://orcid.org/0000-0003-0655-1439"
+    affiliation: "University of Rhode Island"
+  - family-names: Smith
+    given-names: Jason
+    affiliation: "University of Rhode Island"
+preferred-citation:
+  type: article
+  title: "Smooth orthogonal decomposition as a real symmetric decomposition: damping, circulation, finite windows and noise"
+  authors:
+    - family-names: Chelidze
+      given-names: David
+      orcid: "https://orcid.org/0000-0003-0655-1439"
+      affiliation: "University of Rhode Island"
+    - family-names: Smith
+      given-names: Jason
+      affiliation: "University of Rhode Island"
+  journal: "Journal of Sound and Vibration"
+  status: submitted
+  year: 2026

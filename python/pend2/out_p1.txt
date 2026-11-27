@@ -1,0 +1,44 @@
+Coupled pendulum r = 0.9, w0 = 9.894 rad/s, LNM frequencies (Hz): [1.60717 1.88287]
+LNM shapes (columns, max-normalized): [[-1.0, -0.6006], [-0.7414, 1.0]]
+
+[1a] Exact covariances, zb = 0.01
+case       d        err1        err2     kappa  |err| -SB^T  identity   rho_F  F22/F11
+WC      0.00   2.220e-16   2.220e-16  1.54e-15      2.2e-16   1.0e-15   0.000        1
+WC      0.50   1.110e-15   3.997e-15  1.81e-14      3.6e-15   1.1e-14   0.470    0.678
+WC      0.90  -2.776e-15   6.661e-16  5.69e-14      3.0e-15   7.4e-15   0.886    0.487
+base    0.00  -7.629e-06   5.558e-06  1.22e-01      4.4e-16   1.8e-14  -1.000   0.0398
+base    0.50   1.854e-04  -3.607e-03  2.34e-01      1.2e-14   8.8e-14  -1.000   0.0398
+base    0.90   5.313e-04  -6.422e-03  2.85e-01      3.3e-15   3.8e-14  -1.000   0.0398
+tq1     0.00  -7.629e-06   5.558e-06  1.22e-01      2.2e-16   1.6e-15   1.000    0.445
+tq1     0.50  -1.977e-04   2.986e-04  6.24e-02      6.2e-15   1.5e-14   1.000    0.445
+tq1     0.90  -8.730e-05   9.536e-05  1.31e-02      3.0e-15   7.2e-15   1.000    0.445
+iso     0.00  -7.179e-08   5.230e-08  1.18e-02      4.4e-16   1.3e-15  -0.097     1.08
+iso     0.50   3.347e-04  -2.102e-04  6.92e-02      1.6e-15   1.3e-14  -0.097     1.08
+iso     0.90   1.235e-03  -5.570e-04  1.20e-01      3.3e-15   1.0e-14  -0.097     1.08
+
+[1b] Light-damping law: worst-mode |error| against zb
+base  d=0.0: slope (zb <= 1e-2)  4.00;  |err| at zb = 1e-3, 1e-2, 1e-1: 7.83e-10 7.63e-06 1.95e-02
+base  d=0.5: slope (zb <= 1e-2)  1.99;  |err| at zb = 1e-3, 1e-2, 1e-1: 3.90e-05 3.61e-03 4.29e-02
+tq1   d=0.0: slope (zb <= 1e-2)  4.00;  |err| at zb = 1e-3, 1e-2, 1e-1: 7.83e-10 7.63e-06 1.95e-02
+tq1   d=0.5: slope (zb <= 1e-2)  2.00;  |err| at zb = 1e-3, 1e-2, 1e-1: 2.99e-06 2.99e-04 2.55e-02
+iso   d=0.0: slope (zb <= 1e-2)  4.13;  |err| at zb = 1e-3, 1e-2, 1e-1: 7.37e-12 7.18e-08 1.38e-04
+iso   d=0.5: slope (zb <= 1e-2)  2.00;  |err| at zb = 1e-3, 1e-2, 1e-1: 3.43e-06 3.35e-04 8.49e-03
+
+[1c] Design: base forcing, zb = 0.01, d = 0.5, against length ratio r
+r=1.00: f = 1.5747, 1.8109 Hz;  err = -4.62e-04, -6.29e-02;  kappa = 0.705;  F22/F11 = 0
+r=0.98: f = 1.5823, 1.8227 Hz;  err = -1.46e-04, -3.71e-02;  kappa = 0.586;  F22/F11 = 0.00168
+r=0.95: f = 1.5927, 1.8428 Hz;  err = +9.12e-05, -1.24e-02;  kappa = 0.376;  F22/F11 = 0.0104
+r=0.90: f = 1.6072, 1.8829 Hz;  err = +1.85e-04, -3.61e-03;  kappa = 0.234;  F22/F11 = 0.0398
+r=0.85: f = 1.6185, 1.9315 Hz;  err = +2.06e-04, -1.54e-03;  kappa = 0.171;  F22/F11 = 0.083
+r=0.80: f = 1.6271, 1.9890 Hz;  err = +1.96e-04, -7.84e-04;  kappa = 0.134;  F22/F11 = 0.134
+r=0.75: f = 1.6336, 2.0562 Hz;  err = +1.73e-04, -4.42e-04;  kappa = 0.108;  F22/F11 = 0.188
+
+[1d] Data level: nonlinear model, white base acceleration, quantized encoders
+RMS target 3.0 deg (measured [3.   2.33] deg):  exact linear S12 = -2.1982e-03
+   exact : SOD err = -6.74e-04, -5.40e-03;  S12 = -2.2105e-03;  after -S B^T: -8.69e-04, -1.78e-03
+   SG    : SOD err = -8.96e-04, -4.14e-03;  S12 = -2.2107e-03;  after -S B^T: -1.09e-03, -5.22e-04
+   cd8   : SOD err = +1.01e-03, +2.32e-02;  S12 = -2.2100e-03;  after -S B^T: +5.48e-04, +2.63e-02
+RMS target 15.0 deg (measured [15.18 11.36] deg):  exact linear S12 = -5.4956e-02
+   exact : SOD err = -1.74e-02, -2.41e-02;  S12 = -6.0234e-02;  after -S B^T: -1.77e-02, -2.17e-02
+   SG    : SOD err = -1.77e-02, -2.42e-02;  S12 = -6.0234e-02;  after -S B^T: -1.80e-02, -2.19e-02
+   cd8   : SOD err = -1.76e-02, -2.35e-02;  S12 = -6.0218e-02;  after -S B^T: -1.81e-02, -2.15e-02

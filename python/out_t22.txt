@@ -1,0 +1,2 @@
+classical      cases=150  slope=2.02  intercept exp=1.09  loglog corr=0.99  median ratio=1.30  (5-95%: 0.31-1.78)
+non-classical  cases=150  slope=1.03  intercept exp=1.51  loglog corr=0.98  median ratio=0.99  (5-95%: 0.50-3.33)

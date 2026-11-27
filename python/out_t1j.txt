@@ -1,0 +1,2 @@
+classical    : max err/(kappa*zeta_max) = 0.20, median 0.00; corr(log err, log kappa*zeta) = 0.99; kappa range 4.53e-03-0.66
+non-classical: max err/(kappa*zeta_max) = 2.49, median 1.01; corr(log err, log kappa*zeta) = 0.99; kappa range 3.02e-03-0.76

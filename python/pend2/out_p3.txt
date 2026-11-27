@@ -1,0 +1,18 @@
+NNM1 backbone (r = 0.9): f(1 deg) = 1.60714 Hz, f(90 deg) = 1.35108 Hz; msf/omega - 1 at 30, 60, 90 deg: 6.45e-06, 1.43e-04, 1.13e-03
+NNM2 backbone (r = 0.9): f(1 deg) = 1.88274 Hz, f(90 deg) = 1.38210 Hz; msf/omega - 1 at 30, 60, 90 deg: 6.87e-05, 7.02e-04, 3.14e-03
+NNM1 eq   exact  : 12 windows (A >= 5 deg), A from 76.7 deg;  cfg plain -5.6e-03 (max 3.9e-02), cfg corr -7.9e-04 (max 4.9e-03), state plain -7.0e-04 (max 7.3e-03), state corr -7.3e-04 (max 8.7e-03); msf/omega-1 median +1.3e-05; zero-crossing/omega-1 median +3.2e-04
+      excluded windows (A < 5 deg): 1, amplitudes [4.5] deg, corrected cfg errors [-0.0059], plain [0.0085]
+NNM1 eq   encoder: 12 windows (A >= 5 deg), A from 76.7 deg;  cfg plain -5.6e-03 (max 3.9e-02), cfg corr -7.9e-04 (max 4.9e-03), state plain +1.7e-03 (max 1.9e-02), state corr +1.4e-03 (max 2.2e-02); msf/omega-1 median +1.3e-05; zero-crossing/omega-1 median +3.2e-04
+      excluded windows (A < 5 deg): 1, amplitudes [4.5] deg, corrected cfg errors [-0.0056], plain [0.0087]
+NNM1 uneq exact  :  9 windows (A >= 5 deg), A from 73.7 deg;  cfg plain -8.0e-03 (max 3.9e-02), cfg corr -1.3e-03 (max 2.4e-03), state plain +6.9e-04 (max 3.3e-03), state corr -2.4e-04 (max 5.3e-03); msf/omega-1 median +1.6e-05; zero-crossing/omega-1 median +1.8e-03
+      excluded windows (A < 5 deg): 2, amplitudes [4.4 1.2] deg, corrected cfg errors [-0.0009 -0.0171], plain [-0.0626 -0.0531]
+NNM1 uneq encoder:  9 windows (A >= 5 deg), A from 73.7 deg;  cfg plain -8.0e-03 (max 3.9e-02), cfg corr -1.3e-03 (max 2.6e-03), state plain +2.8e-03 (max 1.2e-02), state corr +3.0e-03 (max 8.7e-03); msf/omega-1 median +1.6e-05; zero-crossing/omega-1 median +1.8e-03
+      excluded windows (A < 5 deg): 2, amplitudes [4.1 1.2] deg, corrected cfg errors [-0.0009 -0.0237], plain [-0.0625 -0.0514]
+NNM2 eq   exact  : 18 windows (A >= 5 deg), A from 77.7 deg;  cfg plain +3.7e-03 (max 4.4e-02), cfg corr -4.1e-04 (max 3.7e-03), state plain +3.1e-04 (max 1.1e-02), state corr -2.7e-04 (max 1.8e-02); msf/omega-1 median +8.8e-05; zero-crossing/omega-1 median +7.0e-04
+      excluded windows (A < 5 deg): 3, amplitudes [4.9 2.8 1.5] deg, corrected cfg errors [-0.0027 -0.0055 -0.0153], plain [-0.0341 -0.0518 -0.0881]
+NNM2 eq   encoder: 18 windows (A >= 5 deg), A from 77.7 deg;  cfg plain +3.7e-03 (max 4.4e-02), cfg corr -3.9e-04 (max 3.7e-03), state plain +1.2e-03 (max 1.1e-02), state corr +1.0e-03 (max 1.8e-02); msf/omega-1 median +8.8e-05; zero-crossing/omega-1 median +7.2e-04
+      excluded windows (A < 5 deg): 3, amplitudes [4.9 2.6 1.3] deg, corrected cfg errors [-0.0025 -0.0055 -0.0144], plain [-0.0341 -0.0517 -0.0874]
+NNM2 uneq exact  : 12 windows (A >= 5 deg), A from 72.4 deg;  cfg plain -1.0e-02 (max 3.9e-02), cfg corr -1.7e-03 (max 4.3e-03), state plain -3.0e-04 (max 9.9e-03), state corr -3.0e-04 (max 1.4e-02); msf/omega-1 median +7.0e-05; zero-crossing/omega-1 median +1.5e-03
+      excluded windows (A < 5 deg): 1, amplitudes [2.9] deg, corrected cfg errors [-0.0121], plain [-0.0735]
+NNM2 uneq encoder: 12 windows (A >= 5 deg), A from 72.4 deg;  cfg plain -1.0e-02 (max 3.9e-02), cfg corr -1.7e-03 (max 4.3e-03), state plain +1.6e-03 (max 1.0e-02), state corr +8.5e-04 (max 1.3e-02); msf/omega-1 median +7.0e-05; zero-crossing/omega-1 median +1.5e-03
+      excluded windows (A < 5 deg): 1, amplitudes [2.9] deg, corrected cfg errors [-0.0121], plain [-0.0733]

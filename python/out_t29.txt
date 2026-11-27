@@ -1,0 +1,10 @@
+damping scale 1
+|s_i| = [0.753688 1.595321 1.918159]   zeta_i = [0.0163 0.0134 0.0101]   undamped w = [0.753504 1.595122 1.918866]
+T=   50: state SOD sqrt(1/lambda) = [0.75156 0.75567 1.5882  1.60246 1.9135  1.92323] | rel err vs |s|: [0.002822 0.004473 0.002646] | pair geometric mean err [-1.01e-04 -6.00e-06  1.06e-04] | plane angle (deg) [0.66 1.29 1.16] | config SOD err [-0.00249  0.00082  0.00209]
+T=  200: state SOD sqrt(1/lambda) = [0.75346 0.75388 1.59272 1.59778 1.91457 1.922  ] | rel err vs |s|: [0.000297 0.001628 0.002002] | pair geometric mean err [-1.8e-05 -4.6e-05  6.5e-05] | plane angle (deg) [0.35 1.27 1.14] | config SOD err [0.00025 0.00043 0.00101]
+T= 1000: state SOD sqrt(1/lambda) = [0.75241 0.7549  1.58957 1.60084 1.91404 1.92277] | rel err vs |s|: [0.001691 0.003605 0.002403] | pair geometric mean err [-4.50e-05 -7.90e-05  1.25e-04] | plane angle (deg) [0.57 1.71 1.58] | config SOD err [-0.0003  -0.00303  0.00047]
+damping scale 5
+|s_i| = [0.758179 1.600099 1.901104]   zeta_i = [0.0815 0.0691 0.0488]   undamped w = [0.753504 1.595122 1.918866]
+T=   50: state SOD sqrt(1/lambda) = [0.74301 0.77135 1.56944 1.6252  1.89298 1.92223] | rel err vs |s|: [0.02001  0.019161 0.011114] | pair geometric mean err [-0.001494 -0.001888  0.00339 ] | plane angle (deg) [3.09 6.52 7.36] | config SOD err [-0.01543 -0.00467  0.004  ]
+T=  200: state SOD sqrt(1/lambda) = [0.75558 0.76026 1.58534 1.6142  1.88537 1.91924] | rel err vs |s|: [0.003428 0.009226 0.009539] | pair geometric mean err [-0.000345 -0.000247  0.000592] | plane angle (deg) [1.51 3.66 3.75] | config SOD err [-0.00028 -0.0027  -0.00234]
+T= 1000: state SOD sqrt(1/lambda) = [0.74802 0.7662  1.56709 1.62634 1.88113 1.93585] | rel err vs |s|: [0.013404 0.020627 0.018275] | pair geometric mean err [-0.001484 -0.002287  0.003782] | plane angle (deg) [4.4  9.34 9.35] | config SOD err [-0.00686 -0.0165  -0.00453]

@@ -1,0 +1,5 @@
+numpy==2.5.*
+scipy==1.18.*
+matplotlib==3.10.9
+numba==0.68.*
+h5py==3.16.*    # pendulum/fit_single_pendulum.py only

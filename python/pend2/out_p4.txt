@@ -1,0 +1,14 @@
+3 mm up  : peak th1 =  49.69 deg at 1.56 Hz (th2 24.21 deg); max |steady-state check| 3.9e-02; SOD/fd - 1 (median |.|, max |.|) 9.1e-03, 7.5e-01; max harmonic content 0.237;  elapsed 9 s
+3 mm down: peak th1 =  88.36 deg at 1.37 Hz (th2 23.37 deg); max |steady-state check| 3.5e-02; SOD/fd - 1 (median |.|, max |.|) 8.0e-03, 7.3e-01; max harmonic content 0.074;  elapsed 17 s
+4 mm up  : peak th1 =  56.93 deg at 1.54 Hz (th2 23.33 deg); max |steady-state check| 1.8e-01; SOD/fd - 1 (median |.|, max |.|) 8.4e-03, 1.2e+00; max harmonic content 0.349;  elapsed 25 s
+4 mm down: peak th1 = 101.67 deg at 1.29 Hz (th2 20.71 deg); max |steady-state check| 2.8e-02; SOD/fd - 1 (median |.|, max |.|) 7.7e-03, 1.2e+00; max harmonic content 0.068;  elapsed 33 s
+5 mm up  : peak th1 =  61.98 deg at 1.52 Hz (th2 20.62 deg); max |steady-state check| 9.9e-02; SOD/fd - 1 (median |.|, max |.|) 8.6e-03, 2.1e+00; max harmonic content 0.275;  elapsed 41 s
+5 mm down: peak th1 = 110.75 deg at 1.23 Hz (th2 18.69 deg); max |steady-state check| 5.7e-02; SOD/fd - 1 (median |.|, max |.|) 7.7e-03, 1.7e+00; max harmonic content 0.088;  elapsed 48 s
+6 mm up  : peak th1 =  63.93 deg at 1.52 Hz (th2 20.52 deg); max |steady-state check| 2.2e-01; SOD/fd - 1 (median |.|, max |.|) 9.2e-03, 1.1e+00; max harmonic content 0.859;  elapsed 56 s
+6 mm down: peak th1 = 117.89 deg at 1.18 Hz (th2 17.25 deg); max |steady-state check| 4.8e-01; SOD/fd - 1 (median |.|, max |.|) 8.1e-03, 1.0e+00; max harmonic content 1.471;  elapsed 63 s
+3 mm: up/down differ (> 2 deg in th1) on 1.37-1.55 Hz (19 steps)
+4 mm: up/down differ (> 2 deg in th1) on 1.29-1.53 Hz (25 steps)
+5 mm: up/down differ (> 2 deg in th1) on 1.23-1.84 Hz (31 steps)
+6 mm: up/down differ (> 2 deg in th1) on 1.18-1.83 Hz (45 steps)
+steady steps (|check| < 0.01): 912 of 968; smoothest SOD frequency / drive - 1: median |.| 4.07e-03, max |.| 3.34e-02; second direction median |.| 2.75e-02
+columns: fd, amp1, amp2 (deg), phase1, phase2 (deg, re base displacement), SOD1/fd-1, SOD2/fd-1, check, harmonic content

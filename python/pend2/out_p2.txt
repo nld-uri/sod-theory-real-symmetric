@@ -1,0 +1,36 @@
+
+zb = 0.003: |s| = [10.0982 11.8303] rad/s, zeta_true = [0.0035  0.00203], T = 101.1 s
+  exact: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 9.0e-05 max 9.0e-05;  angle med 2.43 max 2.66 deg;  |zeta/zeta-1| med 2.3e-06 max 2.3e-06;  subspace |s/s-1| max 2.0e-15
+   plane 2: |prod/|s|-1| med 9.0e-05 max 9.0e-05;  angle med 1.53 max 1.67 deg;  |zeta/zeta-1| med 1.5e-03 max 1.5e-03;  subspace |s/s-1| max 2.6e-15
+  encoder: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 3.8e-02 max 4.1e-02;  angle med 7.15 max 11.11 deg;  |zeta/zeta-1| med 6.9e-02 max 1.8e-01;  subspace |s/s-1| max 4.8e-05
+   plane 2: |prod/|s|-1| med 1.7e-02 max 1.8e-02;  angle med 4.60 max 6.03 deg;  |zeta/zeta-1| med 9.0e-02 max 2.9e-01;  subspace |s/s-1| max 3.0e-05
+  encoder+lag: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 3.3e-04 max 1.2e-03;  angle med 2.48 max 2.92 deg;  |zeta/zeta-1| med 8.1e-03 max 1.3e-02;  subspace |s/s-1| max 4.8e-05
+   plane 2: |prod/|s|-1| med 1.3e-04 max 3.7e-04;  angle med 1.59 max 1.76 deg;  |zeta/zeta-1| med 1.9e-02 max 2.5e-02;  subspace |s/s-1| max 3.0e-05
+  inter-plane correlation scale zb w/dw = 0.017
+
+zb = 0.01: |s| = [10.0993 11.8291] rad/s, zeta_true = [0.01168 0.00675], T = 30.3 s
+  exact: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 1.0e-03 max 1.0e-03;  angle med 7.96 max 8.80 deg;  |zeta/zeta-1| med 6.9e-05 max 6.9e-05;  subspace |s/s-1| max 6.2e-15
+   plane 2: |prod/|s|-1| med 1.0e-03 max 1.0e-03;  angle med 4.98 max 5.56 deg;  |zeta/zeta-1| med 1.6e-02 max 1.6e-02;  subspace |s/s-1| max 4.9e-15
+  encoder: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 4.0e-02 max 4.3e-02;  angle med 11.81 max 18.96 deg;  |zeta/zeta-1| med 8.0e-02 max 2.3e-01;  subspace |s/s-1| max 1.8e-04
+   plane 2: |prod/|s|-1| med 1.9e-02 max 2.1e-02;  angle med 7.34 max 9.27 deg;  |zeta/zeta-1| med 1.0e-01 max 3.2e-01;  subspace |s/s-1| max 1.2e-04
+  encoder+lag: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 1.0e-03 max 3.5e-03;  angle med 8.21 max 9.52 deg;  |zeta/zeta-1| med 2.8e-02 max 4.2e-02;  subspace |s/s-1| max 1.8e-04
+   plane 2: |prod/|s|-1| med 1.0e-03 max 1.6e-03;  angle med 5.08 max 5.63 deg;  |zeta/zeta-1| med 7.4e-02 max 1.0e-01;  subspace |s/s-1| max 1.2e-04
+  inter-plane correlation scale zb w/dw = 0.057
+
+zb = 0.03: |s| = [10.1081 11.8188] rad/s, zeta_true = [0.03513 0.02018], T = 10.1 s
+  exact: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 8.7e-03 max 8.7e-03;  angle med 21.36 max 24.84 deg;  |zeta/zeta-1| med 7.2e-04 max 7.2e-04;  subspace |s/s-1| max 2.4e-15
+   plane 2: |prod/|s|-1| med 8.7e-03 max 8.7e-03;  angle med 13.69 max 16.10 deg;  |zeta/zeta-1| med 1.3e-01 max 1.3e-01;  subspace |s/s-1| max 3.6e-15
+  encoder: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 4.0e-02 max 5.6e-02;  angle med 32.25 max 41.12 deg;  |zeta/zeta-1| med 1.2e-01 max 2.8e-01;  subspace |s/s-1| max 4.9e-04
+   plane 2: |prod/|s|-1| med 3.4e-02 max 4.4e-02;  angle med 16.53 max 30.22 deg;  |zeta/zeta-1| med 2.2e-01 max 7.5e-01;  subspace |s/s-1| max 2.3e-04
+  encoder+lag: pairing failures 0/30
+   plane 1: |prod/|s|-1| med 9.1e-03 max 1.4e-02;  angle med 22.72 max 27.33 deg;  |zeta/zeta-1| med 7.8e-02 max 9.5e-02;  subspace |s/s-1| max 4.9e-04
+   plane 2: |prod/|s|-1| med 9.2e-03 max 1.0e-02;  angle med 13.45 max 15.60 deg;  |zeta/zeta-1| med 3.1e-01 max 3.4e-01;  subspace |s/s-1| max 2.3e-04
+  inter-plane correlation scale zb w/dw = 0.174

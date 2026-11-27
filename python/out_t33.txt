@@ -1,0 +1,18 @@
+rows: 14  L from 0.25 to 8.0
+SOD: log-log slope -1.15
+symmetric correction: log-log slope -2.08
+largest window with any non-PD case: 0.556 T1 (fraction 0.05); all windows from 0.726 T1 on are PD
+[[0.25       0.7       ]
+ [0.32637792 0.45      ]
+ [0.4260902  0.25      ]
+ [0.55626574 0.05      ]
+ [0.72621143 0.        ]
+ [0.94807751 0.        ]
+ [1.23772629 0.        ]
+ [1.61586614 0.        ]
+ [2.10953215 0.        ]
+ [2.7540189  0.        ]
+ [3.59540389 0.        ]
+ [4.69384184 0.        ]
+ [6.12786543 0.        ]
+ [8.         0.        ]]
