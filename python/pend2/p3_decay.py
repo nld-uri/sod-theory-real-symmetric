@@ -57,11 +57,16 @@ def win_stats(X, V, A, i0, n, boundary):
         Sv = Sv - (Bm + Bm.T) / 2
     mu = eigh(Sv, Sx, eigvals_only=True)
     f_st = (np.prod(np.maximum(mu, 0)))**0.25
-    # half-cycle extrema of the window coordinate on pendulum 1 (amplitudes a_k) and zero-crossing frequency
+    # half-cycle extrema of the window coordinate on pendulum 1 (amplitudes a_k) and linearly interpolated zero-crossing frequency
     th = X[i0:i0 + n, 0]
-    zc = np.where(np.sign(th[:-1]) != np.sign(th[1:]))[0]
-    pk = np.array([np.max(np.abs(th[a:b + 1])) for a, b in zip(zc[:-1], zc[1:])])
-    f_zc = np.pi / (np.mean(np.diff(zc)) / FS) if len(zc) > 2 else np.nan
+    pos = th >= 0
+    ch = np.where(pos[:-1] != pos[1:])[0]
+    pk = np.array([np.max(np.abs(th[a:b + 1])) for a, b in zip(ch[:-1], ch[1:])])
+    if len(ch) > 2:
+        tz = (ch - th[ch] / (th[ch + 1] - th[ch])) / FS
+        f_zc = np.pi / np.mean(np.diff(tz))
+    else:
+        f_zc = np.nan
     return f_cfg, f_st, pk, f_zc
 
 
@@ -100,11 +105,11 @@ for m in (1, 2):
                              om, np.degrees(Astar)])
             rows = np.array(rows); res[(m, lab, kin)] = rows
             sel = rows[:, 0] >= 5
-            mfun = lambda c: (np.median(rows[sel, c]), np.max(np.abs(rows[sel, c])))
+            mfun = lambda c: (np.nanmedian(rows[sel, c]), np.nanmax(np.abs(rows[sel, c])))
             pr(f'NNM{m} {lab:4s} {kin:7s}: {sel.sum():2d} windows (A >= 5 deg), A from {rows[0,0]:.1f} deg;  '
                f'cfg plain {mfun(1)[0]:+.1e} (max {mfun(1)[1]:.1e}), cfg corr {mfun(2)[0]:+.1e} (max {mfun(2)[1]:.1e}), '
                f'state plain {mfun(3)[0]:+.1e} (max {mfun(3)[1]:.1e}), state corr {mfun(4)[0]:+.1e} (max {mfun(4)[1]:.1e}); '
-               f'msf/omega-1 median {np.median(rows[sel,5]):+.1e}; zero-crossing/omega-1 median {np.nanmedian(rows[sel,6]):+.1e}')
+               f'msf/omega-1 median {np.median(rows[sel,5]):+.1e}; zero-crossing/omega-1 {mfun(6)[0]:+.1e} (max {mfun(6)[1]:.1e})')
             if (~sel).any():
                 pr(f'      excluded windows (A < 5 deg): {(~sel).sum()}, amplitudes {np.round(rows[~sel,0],1)} deg, '
                    f'corrected cfg errors {np.round(rows[~sel,2],4)}, plain {np.round(rows[~sel,1],4)}')

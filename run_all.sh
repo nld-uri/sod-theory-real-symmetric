@@ -1,5 +1,5 @@
 #!/bin/bash
-# Regenerate every number, table and figure of SOD-theory (including the coupled-pendulum section).
+# Regenerate every number, table and figure of SOD-theory (including the hardware & coupled-pendulum section).
 # Usage:  bash run_all.sh        (from any directory; uses the python3 on PATH, or PYTHON=/path/to/python)
 # Outputs: python/out_*.txt, python/*.npz, python/pend2/out_*.txt, python/pend2/*.npz, figures/*.pdf.
 # Stderr and the console output of self-logging scripts go to logs/. Stops at the first error.
@@ -61,7 +61,13 @@ step python mkfig_gsvd          "$PY mkfig_gsvd.py          > ../logs/mkfig_gsvd
 step python mkfig_boundary      "$PY mkfig_boundary.py      > ../logs/mkfig_boundary.log    2> ../logs/mkfig_boundary.err"
 step python mkfig_circulation   "$PY mkfig_circulation.py   > ../logs/mkfig_circulation.log 2> ../logs/mkfig_circulation.err"
 
-echo "=== stage 6: coupled pendulum (python/pend2; p1-p4 write out_p*.txt themselves)"
+echo "=== stage 6: hardware & coupled pendulum (python/pend2)"
+if [[ -f "$HERE/python/pend2/data/4_5_Pendulum_Free_Decay.mat" || -n "${PEND_DATA:-}" || -n "${PEND_RECORD:-}" ]]; then
+  step python/pend2 fit_single_pendulum "$PY fit_single_pendulum.py > ../../logs/fit_single_pendulum.log 2> ../../logs/fit_single_pendulum.err"
+else
+  echo "fit_single_pendulum          skipped (4_5_Pendulum_Free_Decay.mat not staged; using stored single_pendulum_hw.npz)"
+fi
+step python/pend2 mkfig_pend_hw "$PY mkfig_pend_hw.py       > ../../logs/mkfig_pend_hw.log 2> ../../logs/mkfig_pend_hw.err"
 step python/pend2 nnm           "$PY nnm.py                 > out_nnm.txt  2> ../../logs/nnm.err"
 step python/pend2 p1_random     "$PY p1_random.py           > ../../logs/p1_random.log  2> ../../logs/p1_random.err"
 step python/pend2 p2_state      "$PY p2_state.py            > ../../logs/p2_state.log   2> ../../logs/p2_state.err"

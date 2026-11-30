@@ -1,42 +1,67 @@
-A. Farooq--Feeny chain: omega = [0.1838 0.5266 0.8143 1.0966 1.3859 1.6412 1.8366 1.9586], T1 = 34.19, dt = 0.5, p = 100 block rows, 20 seeds
-   medians over seeds. m1: |error| of mode 1; max: worst mode. SSI16/SSI40: fixed orders 16 (true) and 40,
-   poles matched to the true poles for evaluation only. stab: stabilization rule (no truth used); miss: fraction
-   of records where it lost a true mode. SOD uses the exact velocity, so it is reported for noise = 0 only.
- zeta1  T/T1 noise |   SOD m1  SOD max | SSI16 max | SSI40 m1 SSI40 max | stab max  miss
- 0.027   100  0.00 |  4.5e-03  4.8e-03 |        -- |  5.9e-03   6.2e-03 |  8.5e-03  0.70   (SSI40 all modes matched in 1.00 of records)
-                      SSI40 m1 matched in 1.00 of records; order 16 missed modes (fraction of records per mode 1..8): [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.15, 1.0]
- 0.027   100  0.01 |       --       -- |        -- |  5.7e-03   6.0e-03 |  8.4e-03  0.65   (SSI40 all modes matched in 1.00 of records)
-                      SSI40 m1 matched in 1.00 of records; order 16 missed modes (fraction of records per mode 1..8): [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.15, 1.0]
- 0.027  1000  0.00 |  1.5e-03  1.5e-03 |   1.2e-03 |  1.7e-03   1.9e-03 |  2.0e-03  0.05   (SSI40 all modes matched in 1.00 of records)
-                      SSI40 m1 matched in 1.00 of records; order 16 missed modes (fraction of records per mode 1..8): [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.9]
- 0.027  1000  0.01 |       --       -- |   1.2e-03 |  1.7e-03   1.9e-03 |  1.9e-03  0.05   (SSI40 all modes matched in 1.00 of records)
-                      SSI40 m1 matched in 1.00 of records; order 16 missed modes (fraction of records per mode 1..8): [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.9]
- 0.027 10000  0.00 |  4.1e-04  4.6e-04 |   5.8e-04 |  5.7e-04   5.7e-04 |  7.2e-04  0.00   (SSI40 all modes matched in 1.00 of records)
-                      SSI40 m1 matched in 1.00 of records; order 16 missed modes (fraction of records per mode 1..8): [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
- 0.027 10000  0.01 |       --       -- |   5.9e-04 |  5.7e-04   5.7e-04 |  7.2e-04  0.00   (SSI40 all modes matched in 1.00 of records)
-                      SSI40 m1 matched in 1.00 of records; order 16 missed modes (fraction of records per mode 1..8): [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
- 0.800   100  0.00 |  8.7e-02  8.7e-02 |        -- |       --        -- |       --  1.00   (SSI40 all modes matched in 0.00 of records)
-                      SSI40 m1 matched in 0.00 of records; order 16 missed modes (fraction of records per mode 1..8): [0.9, 0.3, 0.3, 0.05, 1.0, 1.0, 1.0, 1.0]
- 0.800   100  0.01 |       --       -- |        -- |       --        -- |       --  1.00   (SSI40 all modes matched in 0.00 of records)
-                      SSI40 m1 matched in 0.00 of records; order 16 missed modes (fraction of records per mode 1..8): [0.95, 0.3, 0.3, 0.05, 1.0, 1.0, 1.0, 1.0]
- 0.800  1000  0.00 |  8.8e-02  8.8e-02 |        -- |  6.4e-02   6.4e-02 |  1.6e-01  0.95   (SSI40 all modes matched in 0.55 of records)
-                      SSI40 m1 matched in 0.55 of records; order 16 missed modes (fraction of records per mode 1..8): [0.3, 0.0, 0.0, 0.15, 0.2, 1.0, 1.0, 1.0]
- 0.800  1000  0.01 |       --       -- |        -- |  6.3e-02   6.3e-02 |       --  1.00   (SSI40 all modes matched in 0.55 of records)
-                      SSI40 m1 matched in 0.55 of records; order 16 missed modes (fraction of records per mode 1..8): [0.3, 0.0, 0.0, 0.15, 0.2, 1.0, 1.0, 1.0]
- 0.800 10000  0.00 |  9.0e-02  9.0e-02 |        -- |  2.6e-02   4.1e-02 |  2.4e-02  0.90   (SSI40 all modes matched in 0.70 of records)
-                      SSI40 m1 matched in 0.70 of records; order 16 missed modes (fraction of records per mode 1..8): [0.05, 0.0, 0.0, 0.0, 0.05, 0.7, 1.0, 1.0]
- 0.800 10000  0.01 |       --       -- |        -- |  2.7e-02   4.3e-02 |  2.6e-02  0.95   (SSI40 all modes matched in 0.75 of records)
-                      SSI40 m1 matched in 0.75 of records; order 16 missed modes (fraction of records per mode 1..8): [0.05, 0.0, 0.0, 0.0, 0.05, 0.7, 1.0, 1.0]
-   (elapsed 396 s)
+A. Farooq--Feeny 8-DOF chain: omega = [0.1838 0.5266 0.8143 1.0966 1.3859 1.6412 1.8366 1.9586], T1 = 34.19
+
+A (dt_sim=0.5, spp8=6.4, lag_cd=1 -> w8*tau=0.979 rad, SG(5) cutoff=1.53 f_max, dt_ssi=0.5, p=100, 20 seeds)
+ zeta1  T/T1 noise | SODex m1 SODex mx | CDlag m1 CDlag mx |    SG m1    SG mx | SSI16 mx SSI40 m1 SSI40 mx |  stab mx  miss
+ 0.027   100  0.00 |  4.5e-03  4.8e-03 |  6.8e-03  7.4e-03 |  5.2e-03  2.9e-02 |       --  5.9e-03  6.2e-03 |  5.5e-03  0.05
+ 0.027   100  0.01 |       --       -- |  6.8e-03  7.3e-03 |  3.7e-03  2.9e-02 |       --  5.7e-03  6.0e-03 |  5.5e-03  0.05
+ 0.027  1000  0.00 |  1.5e-03  1.5e-03 |  3.2e-03  4.3e-03 |  1.9e-03  2.8e-02 |  1.2e-03  1.7e-03  1.9e-03 |  1.7e-03  0.00
+ 0.027  1000  0.01 |       --       -- |  3.2e-03  4.2e-03 |  1.3e-03  2.8e-02 |  1.2e-03  1.7e-03  1.9e-03 |  1.7e-03  0.00
+ 0.027 10000  0.00 |  4.1e-04  4.6e-04 |  2.5e-03  4.2e-03 |  6.7e-04  2.9e-02 |  5.8e-04  5.7e-04  5.7e-04 |  6.3e-04  0.00
+ 0.027 10000  0.01 |       --       -- |  2.5e-03  4.2e-03 |  1.9e-03  2.9e-02 |  5.9e-04  5.7e-04  5.7e-04 |  6.4e-04  0.00
+ 0.800   100  0.00 |  8.7e-02  8.7e-02 |  1.2e-01  1.2e-01 |  9.7e-02  9.7e-02 |       --       --       -- |       --  1.00
+ 0.800   100  0.01 |       --       -- |  1.2e-01  1.2e-01 |  9.5e-02  9.5e-02 |       --       --       -- |       --  1.00
+ 0.800  1000  0.00 |  8.8e-02  8.8e-02 |  1.3e-01  1.3e-01 |  9.8e-02  9.8e-02 |       --  6.4e-02  6.4e-02 |       --  1.00
+ 0.800  1000  0.01 |       --       -- |  1.3e-01  1.3e-01 |  9.6e-02  9.6e-02 |       --  6.3e-02  6.3e-02 |       --  1.00
+ 0.800 10000  0.00 |  9.0e-02  9.0e-02 |  1.3e-01  1.3e-01 |  1.0e-01  1.0e-01 |       --  2.6e-02  4.1e-02 |       --  1.00
+ 0.800 10000  0.01 |       --       -- |  1.3e-01  1.3e-01 |  9.8e-02  9.8e-02 |       --  2.7e-02  4.3e-02 |       --  1.00
+   (elapsed 374.0 s)
+
+A (dt_sim=0.1, spp8=32.1, lag_cd=3 -> w8*tau=0.588 rad, SG(11) cutoff=3.16 f_max, dt_ssi=0.5, p=100, 20 seeds)
+ zeta1  T/T1 noise | SODex m1 SODex mx | CDlag m1 CDlag mx |    SG m1    SG mx | SSI16 mx SSI40 m1 SSI40 mx |  stab mx  miss
+ 0.027   100  0.00 |  3.5e-03  4.1e-03 |  3.6e-03  4.6e-03 |  3.5e-03  3.9e-03 |       --  6.3e-03  7.0e-03 |  4.3e-03  0.05
+ 0.027   100  0.01 |       --       -- |  3.7e-03  4.5e-03 |  4.1e-03  5.2e-03 |       --  6.4e-03  7.0e-03 |  4.3e-03  0.05
+ 0.027  1000  0.00 |  8.4e-04  1.2e-03 |  1.4e-03  2.1e-03 |  8.6e-04  2.8e-03 |  8.1e-04  1.1e-03  1.3e-03 |  1.3e-03  0.00
+ 0.027  1000  0.01 |       --       -- |  1.4e-03  2.3e-03 |  4.2e-03  4.2e-03 |  8.1e-04  1.1e-03  1.3e-03 |  1.3e-03  0.00
+ 0.027 10000  0.00 |  5.6e-04  6.0e-04 |  1.1e-03  1.8e-03 |  5.5e-04  2.8e-03 |  6.8e-04  7.2e-04  8.2e-04 |  7.7e-04  0.00
+ 0.027 10000  0.01 |       --       -- |  1.1e-03  1.8e-03 |  4.3e-03  4.3e-03 |  6.8e-04  7.2e-04  8.3e-04 |  7.7e-04  0.00
+ 0.800   100  0.00 |  8.4e-02  8.4e-02 |  1.0e-01  1.0e-01 |  8.9e-02  8.9e-02 |       --       --       -- |       --  1.00
+ 0.800   100  0.01 |       --       -- |  1.0e-01  1.0e-01 |  8.6e-02  8.6e-02 |       --       --       -- |       --  1.00
+ 0.800  1000  0.00 |  9.5e-02  9.5e-02 |  1.1e-01  1.1e-01 |  9.9e-02  9.9e-02 |       --  5.5e-02  7.8e-02 |       --  1.00
+ 0.800  1000  0.01 |       --       -- |  1.1e-01  1.1e-01 |  9.6e-02  9.6e-02 |       --  5.5e-02  7.8e-02 |       --  1.00
+ 0.800 10000  0.00 |  9.0e-02  9.0e-02 |  1.1e-01  1.1e-01 |  9.5e-02  9.5e-02 |       --  3.5e-02  4.2e-02 |       --  1.00
+ 0.800 10000  0.01 |       --       -- |  1.1e-01  1.1e-01 |  9.2e-02  9.2e-02 |       --  3.1e-02  3.9e-02 |       --  1.00
+   (elapsed 397.0 s)
 
 B. Coupled pendulum r = 0.9, zeta_b = 0.01, d = 0.5: LNM omega = [10.09814 11.83044] rad/s; |s| = [10.09925 11.82914]; max | |s|/omega - 1 | = 1.1e-04
-B0 exact correlations: SSI true order 6.7e-16, stabilized 2.2e-15; SOD (exact covariances) 3.61e-03
-   failure control (1% sensor noise in R_0): correct build 6.7e-16; build using R_0 1.9e-05 (must be >> 1e-12)
-   records: fs 2048 Hz decimated by 80 to 25.6 Hz for SSI; p = 64 block rows (2.5 s)
- RMS     data  SOD err1  SOD err2 SSI(4) err1      err2 SSI stab err1      err2 spur
-   3    exact -6.74e-04 -5.40e-03   -1.04e-03 -2.30e-03     -1.19e-03 -2.30e-03    2
-   3  encoder -8.96e-04 -4.14e-03   -1.04e-03 -2.30e-03     -1.19e-03 -2.30e-03    2
-     encoder minus exact, SSI errors (true order 1,2; stabilized 1,2): [-6e-08, 5.61e-07, -2.27e-07, -1.55e-07]
-  15    exact -1.74e-02 -2.41e-02   -1.70e-02 -1.84e-02     -1.65e-02 -1.70e-02    0
-  15  encoder -1.77e-02 -2.42e-02   -1.70e-02 -1.84e-02     -1.65e-02 -1.70e-02    0
-     encoder minus exact, SSI errors (true order 1,2; stabilized 1,2): [2.8e-08, 2.2e-08, 1.55e-06, 6.174e-06]
+B0 exact correlations: SSI true order 6.7e-16, stabilized 8.9e-16 (spur 0); SOD (exact covariances) 3.61e-03
+   failure control (1% sensor noise in R_0): correct build SSI(4) 6.7e-16, stab 8.9e-16; build using R_0 1.9e-05 (must be >> 1e-12)
+
+B1. Coupled pendulum random base excitation: 20 realizations (seeds 0..19), fs 2048 Hz decimated by 80 to 25.6 Hz for SSI-COV; p = 64 block rows (2.5 s)
+
+  RMS target = 3 deg:
+    exact   SOD err1      : -7.703e-04 [-1.256e-03, -5.306e-04] (IQR 7.26e-04)
+    exact   SOD err2      : -4.268e-03 [-4.709e-03, -3.550e-03] (IQR 1.16e-03)
+    exact   SSI(4) err1   : -8.913e-04 [-1.380e-03, -2.724e-04] (IQR 1.11e-03)  (miss 0.00)
+    exact   SSI(4) err2   : -5.935e-04 [-1.369e-03, +7.710e-05] (IQR 1.45e-03)
+    exact   SSI stab err1 : -7.766e-04 [-1.494e-03, +1.923e-05] (IQR 1.51e-03)  (miss 0.00, med spur 0)
+    exact   SSI stab err2 : -3.950e-04 [-1.103e-03, +4.248e-04] (IQR 1.53e-03)
+    encoder SOD err1      : -9.947e-04 [-1.489e-03, -7.460e-04] (IQR 7.43e-04)
+    encoder SOD err2      : -3.061e-03 [-3.472e-03, -2.374e-03] (IQR 1.10e-03)
+    encoder SSI(4) err1   : -8.914e-04 [-1.380e-03, -2.723e-04] (IQR 1.11e-03)  (miss 0.00)
+    encoder SSI(4) err2   : -5.935e-04 [-1.369e-03, +7.719e-05] (IQR 1.45e-03)
+    encoder SSI stab err1 : -7.768e-04 [-1.493e-03, +1.910e-05] (IQR 1.51e-03)  (miss 0.00, med spur 0)
+    encoder SSI stab err2 : -3.955e-04 [-1.104e-03, +4.356e-04] (IQR 1.54e-03)
+
+  RMS target = 15 deg:
+    exact   SOD err1      : -1.663e-02 [-1.776e-02, -1.495e-02] (IQR 2.81e-03)
+    exact   SOD err2      : -2.163e-02 [-2.390e-02, -2.015e-02] (IQR 3.75e-03)
+    exact   SSI(4) err1   : -1.578e-02 [-1.717e-02, -1.439e-02] (IQR 2.78e-03)  (miss 0.00)
+    exact   SSI(4) err2   : -1.520e-02 [-1.713e-02, -1.429e-02] (IQR 2.84e-03)
+    exact   SSI stab err1 : -1.563e-02 [-1.678e-02, -1.336e-02] (IQR 3.42e-03)  (miss 0.00, med spur 0)
+    exact   SSI stab err2 : -1.385e-02 [-1.481e-02, -1.320e-02] (IQR 1.61e-03)
+    encoder SOD err1      : -1.695e-02 [-1.805e-02, -1.527e-02] (IQR 2.78e-03)
+    encoder SOD err2      : -2.178e-02 [-2.404e-02, -2.031e-02] (IQR 3.73e-03)
+    encoder SSI(4) err1   : -1.578e-02 [-1.717e-02, -1.439e-02] (IQR 2.78e-03)  (miss 0.00)
+    encoder SSI(4) err2   : -1.520e-02 [-1.713e-02, -1.429e-02] (IQR 2.84e-03)
+    encoder SSI stab err1 : -1.563e-02 [-1.678e-02, -1.334e-02] (IQR 3.44e-03)  (miss 0.00, med spur 0)
+    encoder SSI stab err2 : -1.385e-02 [-1.481e-02, -1.320e-02] (IQR 1.61e-03)
