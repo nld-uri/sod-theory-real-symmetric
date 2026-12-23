@@ -13,8 +13,7 @@ import matplotlib.pyplot as plt
 H = os.path.dirname(os.path.abspath(__file__))
 _py_dir = os.path.join(H, "..")
 for _p in (os.environ.get("NLD_FIGSTYLE_DIR"),
-           H, _py_dir,
-           os.path.expanduser("~/Library/CloudStorage/GoogleDrive-chelidze@uri.edu/My Drive/NLD Templates/NLD brand 2026/Figure guide/python")):
+           H, _py_dir):
     if _p and os.path.isfile(os.path.join(_p, "nld_figstyle.py")) and _p not in sys.path:
         sys.path.insert(0, _p)
         break

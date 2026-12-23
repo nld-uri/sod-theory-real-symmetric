@@ -23,21 +23,18 @@ for k,(S,P,ttl) in enumerate([(Sx,X,r'displacement cloud $\bm{x}(t)$'),(Sv,V,r'v
     ev,U=np.linalg.eigh(S)
     for j in range(2): A.plot([-R*U[0,j],R*U[0,j]],[-R*U[1,j],R*U[1,j]],'--',color=c['gray'],lw=0.7)
     for j in range(2):
-        A.plot([-R*W[0,j],R*W[0,j]],[-R*W[1,j],R*W[1,j]],'-',color=cm[j],lw=1.2,label=rf'$\bm{{\phi}}_{j+1}$')
+        A.plot([-R*W[0,j],R*W[0,j]],[-R*W[1,j],R*W[1,j]],'-',color=cm[j],lw=1.2)
         p=ext(S,W[:,j]); o=W[:,1-j]*0.6*np.linalg.norm(p)   # tangent at p is parallel to the other smooth mode
         A.plot([p[0]-2*o[0],p[0]+2*o[0]],[p[1]-2*o[1],p[1]+2*o[1]],'-.',color=cm[1-j],lw=0.6)
         A.plot(*p,'o',ms=3,color=cm[j])
     A.set_aspect('equal'); A.set_xlim(-R,R); A.set_ylim(-R,R); A.set_title(ttl)
     A.set_xlabel(r'$x_1$' if k==0 else r'$\dot x_1$'); A.set_ylabel(r'$x_2$' if k==0 else r'$\dot x_2$')
-ax[0].plot([],[],'--',color=c['gray'],lw=0.7,label='POD axes')
-A=ax[2]; E=ell(Sx); A.plot(E[0],E[1],'k-',lw=1.1,label=r'$\bm{\varSigma}_x$')
+A=ax[2]; E=ell(Sx); A.plot(E[0],E[1],'k-',lw=1.1)
 for j in range(2):
-    Ev=ell(Sv,1/w[j]); A.plot(Ev[0],Ev[1],'-',color=cm[j],lw=1.0,label=rf'$\bm{{\varSigma}}_v/\omega_{j+1}^2$')
+    Ev=ell(Sv,1/w[j]); A.plot(Ev[0],Ev[1],['--',':'][j],color='k',lw=1.0)
     p=ext(Sx,W[:,j]); A.plot([p[0],-p[0]],[p[1],-p[1]],'o',ms=3,color=cm[j])
-    A.plot([-2*W[0,j],2*W[0,j]],[-2*W[1,j],2*W[1,j]],'-',color=cm[j],lw=0.5)
+    A.plot([-2*W[0,j],2*W[0,j]],[-2*W[1,j],2*W[1,j]],'-',color=cm[j],lw=1.2)
 R=np.max(np.abs(E))*1.35; A.set_xlim(-R,R); A.set_ylim(-R,R); A.set_aspect('equal')
 A.set_title(r'rescaled: contact along $\bm{\phi}_i$'); A.set_xlabel(r'$x_1$'); A.set_ylabel(r'$x_2$')
-h0,l0=ax[0].get_legend_handles_labels(); h2,l2=A.get_legend_handles_labels()
-fig.legend(h0+h2,l0+l2,frameon=False,fontsize=7,loc='lower center',ncol=6)   # outside the panels
 for k,l in enumerate('abc'): ax[k].text(0.03,0.92,f'({l})',transform=ax[k].transAxes)
-pp.latexify(fig); fig.tight_layout(rect=(0,0.07,1,1)); fig.savefig('../figures/fig_gsvd.pdf')
+pp.latexify(fig); fig.tight_layout(); fig.savefig('../figures/fig_gsvd.pdf')
