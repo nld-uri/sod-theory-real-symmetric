@@ -1,8 +1,8 @@
 # Why damping biases smooth orthogonal decomposition: code and stored results
 
-Code, stored outputs, figures and reproduction map for the article *Why damping biases smooth orthogonal decomposition: circulation, forcing mismatch, finite windows, and noise* by David Chelidze and Jason Smith (Nonlinear Dynamics Laboratory, University of Rhode Island), prepared for the *Journal of Sound and Vibration*.
+Code, stored outputs, figures and reproduction map for the article *Why damping biases smooth orthogonal decomposition: circulation, forcing mismatch, finite windows, and noise* by David Chelidze and Jason Smith (Nonlinear Dynamics Laboratory, University of Rhode Island), submitted to the *Journal of Sound and Vibration* (December 2026).
 
-Archive: Zenodo, https://doi.org/10.5281/zenodo.24575462 (DOI reserved; the record is published from this repository's contents at submission).
+Archive: Zenodo, https://doi.org/10.5281/zenodo.24575462.
 License: MIT (`LICENSE`; the vendored SOD Toolbox in `SOD-toolbox/` carries its own MIT license). Citation: `CITATION.cff`.
 
 Every number, table and figure of the article is produced by the scripts in `python/` (with coupled-pendulum and hardware scripts in `python/pend2/`). Section 7.2 validates the single-pendulum model parameters ($\omega_0 = 9.894\,\mathrm{rad/s}$, $\mu_{\mathrm c} = 0.009347\,\mathrm{rad}$, $\kappa_{\mathrm q} = 0.004519\,\mathrm{rad}^{-1}$) and sliding windowed SOD directly on Jason Smith's measured single-pendulum free-decay records via `python/pend2/fit_single_pendulum.py`; $\varepsilon_{\mathrm c} = 0.02\,\mathrm{rad/s}$ is a chosen smoothing width.
